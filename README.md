@@ -1,3 +1,5 @@
+
+
 # Ref-NMS
 Official codebase for AAAI 2021 paper ["Ref-NMS: Breaking Proposal Bottlenecks in Two-Stage Referring Expression Grounding"](https://arxiv.org/abs/2009.01449).
 
@@ -7,7 +9,7 @@ The following dependencies should be enough. See [environment.yml](environment.y
 - pytorch 1.1.0
 - torchvision 0.3.0
 - tensorboard 2.1.0
-- spacy 2.2.3
+- spacy 2.2.3 (with en_core_web_sm 2.2.0)
 
 ## Data Preparation
 Follow instructions in `data/README.md` to setup `data` directory. 
